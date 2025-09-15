@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Анкета для вступления в клан TAPD</title>
+  <link href="https://fonts.googleapis.com/css2?family=VCR+OSD+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="blocks"></canvas>
+  <div class="container">
+    <h1>Вступай в клан TAPD!</h1>
+    <form id="clanForm">
+      <div class="form-group">
+        <label for="robloxName">Имя в Roblox</label>
+        <input type="text" id="robloxName" name="robloxName" placeholder="Твой ник в Roblox" required>
+      </div>
+      <div class="form-group">
+        <label for="profileLink">Ссылка на профиль Roblox</label>
+        <input type="url" id="profileLink" name="profileLink" placeholder="https://www.roblox.com/users/..." pattern="https?://(www\.)?roblox\.com/users/.*" title="Введите корректную ссылку на Roblox-профиль" required>
+      </div>
+      <div class="form-group">
+        <label for="age">Возраст</label>
+        <select id="age" name="age" required>
+          <option value="" disabled selected>Выбери возраст</option>
+          <option value="Меньше 12">Меньше 12</option>
+          <option value="12-14">12-14</option>
+          <option value="15-17">15-17</option>
+          <option value="18+">18+</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="experience">Опыт в Roblox</label>
+        <select id="experience" name="experience" required>
+          <option value="" disabled selected>Выбери опыт</option>
+          <option value="Новичок">Новичок</option>
+          <option value="1-2 года">1-2 года</option>
+          <option value="3+ года">3+ года</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="reason">Почему хочешь в TAPD?</label>
+        <textarea id="reason" name="reason" placeholder="Расскажи, почему ты подходишь для TAPD!" required></textarea>
+      </div>
+      <div class="form-group">
+        <label for="contact">Контакт (Telegram/Discord)</label>
+        <input type="text" id="contact" name="contact" placeholder="@ТвойНик или Discord#1234" required>
+      </div>
+      <button type="submit">Подать заявку в TAPD</button>
+      <div class="success" id="successMessage">Заявка в TAPD отправлена! 🚀</div>
+      <div class="error" id="errorMessage">Ошибка при отправке. Проверь консоль.</div>
+    </form>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
